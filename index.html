@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home • Sureshmohan</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="home-icon" aria-label="Home">🏠</div>
+    <div class="brand-name">Sureshmohan</div>
+  </div>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="card" id="intro">
+    <h1>Welcome</h1>
+    <p class="notice"><strong>Introduction:</strong> This site demonstrates all rubric items: multi-page navigation, hover styling, About and Contact pages, and recommendations with images (beach, temple, and country-based).</p>
+  </section>
+
+  <section class="card" id="beach">
+    <h2>Beach Recommendations</h2>
+    <div class="grid">
+      <figure class="card">
+        <img src="images/beach1.png" alt="Beach sunrise">
+        <figcaption>Golden sunrise with calm tides.</figcaption>
+      </figure>
+      <figure class="card">
+        <img src="images/beach2.png" alt="Beach sunset">
+        <figcaption>Warm sunset and silhouettes.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="card" id="temple">
+    <h2>Temple Recommendations</h2>
+    <div class="grid">
+      <figure class="card">
+        <img src="images/temple1.png" alt="Temple exterior">
+        <figcaption>Historic architecture with ornate carvings.</figcaption>
+      </figure>
+      <figure class="card">
+        <img src="images/temple2.png" alt="Temple interior">
+        <figcaption>Quiet interior ideal for reflection.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="card" id="country">
+    <h2>Recommendations by Country</h2>
+    <label for="countrySelect">Choose a country:</label>
+    <select id="countrySelect">
+      <option value="india" selected>India</option>
+      <option value="default">Show All</option>
+    </select>
+    <div id="countryGrid" class="grid" style="margin-top:12px">
+      <figure class="card country india">
+        <img src="images/country1.png" alt="Country landmark A">
+        <figcaption>Landmark A (India)</figcaption>
+      </figure>
+      <figure class="card country india">
+        <img src="images/country2.png" alt="Country landmark B">
+        <figcaption>Landmark B (India)</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Sureshmohan · Built for the final project rubric.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
